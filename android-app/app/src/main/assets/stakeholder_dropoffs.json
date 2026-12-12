@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Vishal Kabadi Wala Best Scrap Dealer in Jaipur",
+    "kind": "Kabadiwala",
+    "address": "Near 7 Number Chauraha, SKIT Road, Brij Vatika, Vidhyadhar Nagar, Railway Colony, Jagatpura, Jaipur, Rajasthan 302017",
+    "lat": 26.8267,
+    "lon": 75.8494,
+    "hours": "24 hours open",
+    "phone": "7742362060",
+    "accepts": "General scrap; ask specifically about e-waste",
+    "verified": false
+  },
+  {
+    "name": "Old scrap",
+    "kind": "Kabadiwala / salvage yard",
+    "address": "27, Dadu Colony, Jagatpura, Jaipur, Rajasthan 302017",
+    "lat": 26.84607,
+    "lon": 75.85905,
+    "hours": "24 hours open",
+    "phone": "9829037806",
+    "accepts": "General scrap; confirm accepted items",
+    "verified": false
+  },
+  {
+    "name": "Kabadiwala (near Akshay Patra)",
+    "kind": "Kabadiwala",
+    "address": "103, Lotus Villa Road, near Akshay Patra, Jagatpura, Jaipur, Rajasthan 302017",
+    "lat": 26.80624,
+    "lon": 75.86882,
+    "hours": "24 hours open",
+    "phone": "7639039380",
+    "accepts": "General scrap; confirm accepted items",
+    "verified": false
+  },
+  {
+    "name": "ETCO E-WASTE RECYCLER PVT LTD",
+    "kind": "E-waste recycler / company",
+    "address": "D-117, Ambabari Circle, Ambabari, Vidyadhar Nagar, Jaipur, Rajasthan 302039",
+    "lat": 26.94341,
+    "lon": 75.77601,
+    "hours": "Mon-Sat 10:00 AM-6:30 PM (listing)",
+    "phone": "8005587883",
+    "accepts": "E-waste recycler; call to confirm accepted categories and drop-off",
+    "verified": false
+  },
+  {
+    "name": "Urban Metals | E-Waste Recycling Company",
+    "kind": "E-waste recycling company",
+    "address": "E-2118, Ramchandrapura, RIICO Industrial Area, Jaipur, Rajasthan 302022",
+    "lat": 26.77982,
+    "lon": 75.88761,
+    "hours": "Mon-Sat 9:00 AM-5:00 PM (listing)",
+    "phone": "7300003820",
+    "accepts": "E-waste recycling; call to confirm accepted categories and drop-off",
+    "verified": false
+  }
+]

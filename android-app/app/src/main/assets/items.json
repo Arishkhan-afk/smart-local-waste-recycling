@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Vegetable peels",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin or home compost",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Leftover cooked food",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin; do not bag in plastic",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Tea leaves / coffee grounds",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin or compost",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Eggshells",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin or compost",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Fruit peels",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin or compost",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Pooja flowers and leaves",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Green bin or compost; remove plastic and thread",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Dry garden leaves",
+    "category": "Wet",
+    "destination": "Wet",
+    "instruction": "Compost or separate garden-waste pickup if available",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Cooked bones",
+    "category": "Wet",
+    "destination": "Wet (check local rule)",
+    "instruction": "Rules vary; ask ward officer",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Newspaper",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Keep dry; give to kabadiwala",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Cardboard boxes",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Flatten and keep dry",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Greasy pizza box",
+    "category": "Dry",
+    "destination": "Dry / Reject",
+    "instruction": "Clean top may be recycled; greasy part goes to wet or reject",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Plastic bottles (PET)",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Empty, rinse, crush",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Plastic carry bags",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Keep clean and dry; give to kabadiwala",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Milk packets",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Rinse and dry",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Glass bottles",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Rinse; give to kabadiwala",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Broken glass",
+    "category": "Reject",
+    "destination": "Reject (sharp)",
+    "instruction": "Wrap in paper, mark 'glass', keep separate",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Metal cans / tins",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Rinse and give to kabadiwala",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Aluminium foil",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Clean and scrunch into a ball",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Old clothes",
+    "category": "Dry",
+    "destination": "Dry / Reuse",
+    "instruction": "Donate or give to textile collector",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Shoes and chappals",
+    "category": "Dry",
+    "destination": "Dry / Reuse",
+    "instruction": "Donate if usable; else dry waste",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Thermocol",
+    "category": "Dry",
+    "destination": "Dry (hard to recycle)",
+    "instruction": "Ask scrap dealer; few accept it",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Tetra pack cartons",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Rinse, flatten; needs specialist recycler",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Chips / biscuit wrappers",
+    "category": "Dry",
+    "destination": "Dry (low value)",
+    "instruction": "Keep dry; many recyclers do not accept",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Paper cups",
+    "category": "Dry",
+    "destination": "Dry / Reject",
+    "instruction": "Plastic-lined; rinse, ask local rule",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Books and notebooks",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Donate or give to kabadiwala",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Mobile phone",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "E-waste drop-off or exchange offer",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Chargers and cables",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "E-waste drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Laptop / computer",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "Authorised e-waste recycler",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Earphones",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "E-waste drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "AA/AAA batteries",
+    "category": "E-waste",
+    "destination": "Hazardous (e-waste)",
+    "instruction": "Collect in a box; give to e-waste drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Power bank / Li-ion battery",
+    "category": "E-waste",
+    "destination": "Hazardous (e-waste)",
+    "instruction": "Do not crush or puncture; tape terminals; drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Inverter / vehicle battery",
+    "category": "Hazardous",
+    "destination": "Hazardous",
+    "instruction": "Return to dealer or authorised recycler",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Tube light / CFL",
+    "category": "Hazardous",
+    "destination": "Hazardous (mercury)",
+    "instruction": "Keep unbroken; give to e-waste point",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "LED bulb",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "E-waste drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Old TV / fridge / AC",
+    "category": "E-waste",
+    "destination": "E-waste",
+    "instruction": "Dealer exchange or authorised recycler",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Expired medicines",
+    "category": "Hazardous",
+    "destination": "Medical / hazardous",
+    "instruction": "Pharmacy take-back if available; do not flush",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Empty medicine strips",
+    "category": "Reject",
+    "destination": "Reject (check local rule)",
+    "instruction": "Mixed material; ask local rule",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Used syringes / needles",
+    "category": "Hazardous",
+    "destination": "Medical (sharp)",
+    "instruction": "Cap, put in hard container, hand to clinic",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Sanitary pads",
+    "category": "Hazardous",
+    "destination": "Sanitary",
+    "instruction": "Wrap in paper, mark red, keep separate",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Diapers",
+    "category": "Hazardous",
+    "destination": "Sanitary",
+    "instruction": "Wrap and keep separate from wet waste",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Used masks and gloves",
+    "category": "Hazardous",
+    "destination": "Sanitary / medical",
+    "instruction": "Cut straps, wrap, keep separate",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Broken mercury thermometer",
+    "category": "Hazardous",
+    "destination": "Hazardous",
+    "instruction": "Do not touch with bare hands; call municipal helpline",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Paint cans",
+    "category": "Hazardous",
+    "destination": "Hazardous",
+    "instruction": "Keep sealed; special collection or drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Pesticide containers",
+    "category": "Hazardous",
+    "destination": "Hazardous",
+    "instruction": "Do not reuse; hazardous drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Used cooking oil",
+    "category": "Hazardous",
+    "destination": "Hazardous (special)",
+    "instruction": "Never pour in drain; use used-oil collector",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Aerosol / spray cans",
+    "category": "Hazardous",
+    "destination": "Hazardous",
+    "instruction": "Empty fully; hazardous drop-off",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Construction debris",
+    "category": "Special",
+    "destination": "C&D waste",
+    "instruction": "Use municipal C&D point; not with household waste",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Cigarette butts",
+    "category": "Reject",
+    "destination": "Reject",
+    "instruction": "Dry reject bin",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Old plastic buckets / toys",
+    "category": "Dry",
+    "destination": "Dry recyclable",
+    "instruction": "Give to kabadiwala or reuse; remove metal parts",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  },
+  {
+    "name": "Broken crockery / ceramics",
+    "category": "Reject",
+    "destination": "Reject",
+    "instruction": "Wrap and put in reject bin",
+    "tip": "Stakeholder starter guidance is unverified. Check local authority or recycler rules before disposal."
+  }
+]

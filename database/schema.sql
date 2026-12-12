@@ -1,0 +1,8 @@
+-- MySQL reference schema. The runnable MVP uses Spring JPA auto-DDL.
+CREATE DATABASE IF NOT EXISTS smart_local_waste_recycling CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE smart_local_waste_recycling;
+CREATE TABLE IF NOT EXISTS wards (id BIGINT PRIMARY KEY AUTO_INCREMENT,name VARCHAR(120) NOT NULL,city VARCHAR(100) NOT NULL,data_source VARCHAR(255),verified_on DATE);
+CREATE TABLE IF NOT EXISTS waste_items (id BIGINT PRIMARY KEY AUTO_INCREMENT,name VARCHAR(150) NOT NULL,category VARCHAR(40) NOT NULL,destination VARCHAR(120) NOT NULL,instruction TEXT NOT NULL,local_note TEXT,source_url VARCHAR(500),verified_on DATE,INDEX idx_waste_name(name));
+CREATE TABLE IF NOT EXISTS pickup_schedules (id BIGINT PRIMARY KEY AUTO_INCREMENT,ward_id BIGINT NOT NULL,day_of_week VARCHAR(12) NOT NULL,stream VARCHAR(80) NOT NULL,start_time TIME,end_time TIME,note VARCHAR(500),CONSTRAINT fk_schedule_ward FOREIGN KEY(ward_id) REFERENCES wards(id));
+CREATE TABLE IF NOT EXISTS dropoff_points (id BIGINT PRIMARY KEY AUTO_INCREMENT,ward_id BIGINT,name VARCHAR(150) NOT NULL,accepted_materials TEXT NOT NULL,address VARCHAR(255) NOT NULL,opening_hours VARCHAR(120),latitude DECIMAL(10,7),longitude DECIMAL(10,7),verified_on DATE,CONSTRAINT fk_dropoff_ward FOREIGN KEY(ward_id) REFERENCES wards(id));
+CREATE TABLE IF NOT EXISTS community_reports (id BIGINT PRIMARY KEY AUTO_INCREMENT,type VARCHAR(40) NOT NULL,location VARCHAR(180) NOT NULL,note VARCHAR(500) NOT NULL,ward VARCHAR(60) NOT NULL,upvotes INT NOT NULL DEFAULT 0,status VARCHAR(20) NOT NULL DEFAULT 'Open',created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP);

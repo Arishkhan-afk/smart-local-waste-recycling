@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'in.smartwasterecycling.app'
+    compileSdk 36
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'UTF-8'
+    }
+
+    defaultConfig {
+        applicationId 'in.smartwasterecycling.app'
+        minSdk 23
+        targetSdk 36
+        versionCode 6
+        versionName '0.6.0'
+        buildConfigField 'String', 'BACKEND_BASE_URL', '"http://10.0.2.2:8080"'
+    }
+    buildFeatures { buildConfig true }
+}
+
+dependencies {
+    // Bundled model: photo labeling works immediately and stays on-device.
+    implementation 'com.google.mlkit:image-labeling:17.0.9'
+}
